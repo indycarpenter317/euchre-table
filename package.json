@@ -1,0 +1,10 @@
+{
+  "name": "euchre-app",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Online 4-player euchre table with hidden hands",
+  "main": "server.js",
+  "scripts": { "start": "node server.js", "test": "node test/alone.js && node test/e2e.js" },
+  "engines": { "node": ">=18" },
+  "dependencies": { "ws": "^8.18.0" }
+}
